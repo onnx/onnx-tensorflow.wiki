@@ -1,20 +1,20 @@
-*Report generated at 2020-12-07T20:59:28Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([406698259](https://github.com/onnx/onnx-tensorflow/actions/runs/406698259)).*
+*Report generated at 2020-12-17T17:48:41Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([428602558](https://github.com/onnx/onnx-tensorflow/actions/runs/428602558)).*
 
 ## Environment
 Package | Version
 ---- | -----
-Platform | Linux-5.4.0-1031-azure-x86_64-with-debian-buster-sid
-Python | 3.6.12 (default, Oct 28 2020, 13:48:18)  [GCC 7.5.0]
+Platform | Linux-5.4.0-1032-azure-x86_64-with-debian-buster-sid
+Python | 3.6.12 (default, Nov 24 2020, 19:17:35)  [GCC 7.5.0]
 onnx | 1.7.0
-onnx-tf | 1.7.0 ([9a5801b](https://github.com/onnx/onnx-tensorflow/commit/9a5801b68ea9dd4d92dcedce1643c0fdaad7f33a))
+onnx-tf | 1.7.0 ([a5c4d64](https://github.com/onnx/onnx-tensorflow/commit/a5c4d6491004d740a91f598cf5d9fe03511063bf))
 tensorflow | 2.3.1
 
 ## Summary
 Value | Count
 ---- | -----
 Models | 35
-Total | 117
-:heavy_check_mark: Passed | 115
+Total | 124
+:heavy_check_mark: Passed | 122
 :warning: Limitation | 2
 :x: Failed | 0
 :heavy_minus_sign: Skipped | 0
@@ -59,6 +59,13 @@ Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted
 ------ | ----- | ---- | -- | ----- | ------------ | ---------
 :heavy_check_mark: | 1. t5-decoder-with-lm-head-12.onnx | 620M | 6 | 12 | :ok: | :ok:
 :heavy_check_mark: | 2. t5-encoder-12.onnx | 418M | 6 | 12 | :ok: | :ok:
+:heavy_check_mark: | 1. age_googlenet.onnx | 23M | 6 | 11 | :ok: | :ok:
+:heavy_check_mark: | 2. gender_googlenet.onnx | 23M | 6 | 11 | :ok: | :ok:
+:heavy_check_mark: | 3. version-RFB-320.onnx | 1M | 4 | 9 | :ok: | :ok:
+:heavy_check_mark: | 4. version-RFB-640.onnx | 2M | 4 | 9 | :ok: | :ok:
+:heavy_check_mark: | 5. vgg_ilsvrc_16_age_chalearn_iccv2015.onnx | 514M | 6 | 11 | :ok: | :ok:
+:heavy_check_mark: | 6. vgg_ilsvrc_16_age_imdb_wiki.onnx | 514M | 6 | 11 | :ok: | :ok:
+:heavy_check_mark: | 7. vgg_ilsvrc_16_gender_imdb_wiki.onnx | 512M | 6 | 11 | :ok: | :ok:
 
 ### 6. arcface
 vision/body_analysis/arcface
