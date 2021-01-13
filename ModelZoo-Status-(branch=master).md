@@ -1,22 +1,22 @@
-*Report generated at 2021-01-01T20:45:33Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([456587539](https://github.com/onnx/onnx-tensorflow/actions/runs/456587539)).*
+*Report generated at 2021-01-13T23:51:24Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([484001005](https://github.com/onnx/onnx-tensorflow/actions/runs/484001005)).*
 
 ## Environment
 Package | Version
 ---- | -----
-Platform | Linux-5.4.0-1032-azure-x86_64-with-debian-buster-sid
+Platform | Linux-5.4.0-1036-azure-x86_64-with-debian-buster-sid
 Python | 3.6.12 (default, Nov 24 2020, 19:17:35)  [GCC 7.5.0]
 onnx | 1.7.0
-onnx-tf | 1.7.0 ([c46b8f0](https://github.com/onnx/onnx-tensorflow/commit/c46b8f002b281c5f29cbdb63e6eac11f21726aa6))
+onnx-tf | 1.7.0 ([7e1a2a4](https://github.com/onnx/onnx-tensorflow/commit/7e1a2a4b65ba10ed1ad8a133264f34961bfd5e56))
 tensorflow | 2.3.1
 
 ## Summary
 Value | Count
 ---- | -----
-Models | 37
-Total | 124
-:heavy_check_mark: Passed | 106
-:warning: Limitation | 12
-:x: Failed | 6
+Models | 38
+Total | 126
+:heavy_check_mark: Passed | 104
+:warning: Limitation | 15
+:x: Failed | 7
 :heavy_minus_sign: Skipped | 0
 
 ## Details
@@ -26,7 +26,7 @@ text/machine_comprehension/bert-squad
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:heavy_check_mark: | 1. bertsquad-10 | 416M | 5 | 10 | :ok: | :ok: | :ok:
+:x: | 1. bertsquad-10 | 416M | 5 | 10 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 256 / 256 (100%)', 'Max absolute difference: 8.283661', 'Max relative difference: 15.0131445']
 :x: | 2. bertsquad-8 | 416M | 5 | 8 | :ok: | :ok: | ValueError: Tried to convert 'input' to a tensor and failed. Error: None values not supported.
 
 ### 2. bidirectional_attention_flow
@@ -182,7 +182,7 @@ vision/classification/mobilenet
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:heavy_check_mark: | 1. mobilenetv2-7 | 14M | 3 | 7 | :ok: | :ok: | :ok:
+:warning: | 1. mobilenetv2-7 | 13M | 6 | 10 | :ok: | :ok: | No test data provided in model zoo
 
 ### 19. rcnn_ilsvrc13
 vision/classification/rcnn_ilsvrc13
@@ -280,35 +280,43 @@ Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF 
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :x: | 1. FasterRCNN-10 | 160M | 4 | 10 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', '(shapes (80, 4), (77, 4) mismatch)', ' x: array([[ 588.1974 ,  206.06781,  743.93445,  259.08737],', '       [ 273.3301 ,  432.5252 ,  327.75058,  490.80524],']
 
-### 27. mask-rcnn
+### 27. fcn
+vision/object_detection_segmentation/fcn
+
+Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
+------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
+:warning: | 1. fcn-resnet101-11 | 207M | 6 | 11 | :ok: | OpUnsupportedException: Resize coordinate_transformation_mode=pytorch_half_pixel is not supported in Tensorflow. | :heavy_minus_sign:
+:warning: | 2. fcn-resnet50-11 | 135M | 6 | 11 | :ok: | OpUnsupportedException: Resize coordinate_transformation_mode=pytorch_half_pixel is not supported in Tensorflow. | :heavy_minus_sign:
+
+### 28. mask-rcnn
 vision/object_detection_segmentation/mask-rcnn
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :x: | 1. MaskRCNN-10 | 170M | 4 | 10 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', '(shapes (63, 4), (62, 4) mismatch)', ' x: array([[ 475.39844 ,  286.16537 ,  803.5265  ,  553.59546 ],', '       [ 873.8628  ,  402.8742  ,  909.85596 ,  428.6966  ],']
 
-### 28. retinanet
+### 29. retinanet
 vision/object_detection_segmentation/retinanet
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :heavy_check_mark: | 1. retinanet-9 | 218M | 6 | 9 | :ok: | :ok: | :ok:
 
-### 29. ssd
+### 30. ssd
 vision/object_detection_segmentation/ssd
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :heavy_check_mark: | 1. ssd-10 | 77M | 4 | 10 | :ok: | :ok: | :ok:
 
-### 30. ssd-mobilenetv1
+### 31. ssd-mobilenetv1
 vision/object_detection_segmentation/ssd-mobilenetv1
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :x: | 1. ssd_mobilenet_v1_10 | 28M | 5 | 10 | :ok: | :ok: | FileNotFoundError: [Errno 2] No such file or directory: 'wiki/test_model_and_data/ssd_mobilenet_v1/test_data_set_1/input_0.pb'
 
-### 31. tiny-yolov2
+### 32. tiny-yolov2
 vision/object_detection_segmentation/tiny-yolov2
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
@@ -316,35 +324,35 @@ Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF 
 :heavy_check_mark: | 1. tinyyolov2-7 | 61M | 5 | 7 | :ok: | :ok: | :ok:
 :heavy_check_mark: | 2. tinyyolov2-8 | 61M | 5 | 8 | :ok: | :ok: | :ok:
 
-### 32. tiny-yolov3
+### 33. tiny-yolov3
 vision/object_detection_segmentation/tiny-yolov3
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :heavy_check_mark: | 1. tiny-yolov3-11 | 34M | 6 | 11 | :ok: | :ok: | :ok:
 
-### 33. yolov2-coco
+### 34. yolov2-coco
 vision/object_detection_segmentation/yolov2-coco
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :warning: | 1. yolov2-coco-9 | 195M | 4 | 9 | :ok: | :ok: | No test data provided in model zoo
 
-### 34. yolov3
+### 35. yolov3
 vision/object_detection_segmentation/yolov3
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :heavy_check_mark: | 1. yolov3-10 | 236M | 5 | 10 | :ok: | :ok: | :ok:
 
-### 35. yolov4
+### 36. yolov4
 vision/object_detection_segmentation/yolov4
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :warning: | 1. yolov4 | 246M | 6 | 11 | :ok: | OpUnsupportedException: Resize coordinate_transformation_mode=half_pixel and  mode=nearest is not supported in Tensorflow. | :heavy_minus_sign:
 
-### 36. fast_neural_style
+### 37. fast_neural_style
 vision/style_transfer/fast_neural_style
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
@@ -360,7 +368,7 @@ Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF 
 :heavy_check_mark: | 9. udnie-8 | 6M | 4 | 8 | :ok: | :ok: | :ok:
 :heavy_check_mark: | 10. udnie-9 | 6M | 4 | 9 | :ok: | :ok: | :ok:
 
-### 37. sub_pixel_cnn_2016
+### 38. sub_pixel_cnn_2016
 vision/super_resolution/sub_pixel_cnn_2016
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
