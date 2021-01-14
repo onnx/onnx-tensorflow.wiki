@@ -1,4 +1,4 @@
-*Report generated at 2021-01-13T23:51:24Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([484001005](https://github.com/onnx/onnx-tensorflow/actions/runs/484001005)).*
+*Report generated at 2021-01-14T00:36:08Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([484056704](https://github.com/onnx/onnx-tensorflow/actions/runs/484056704)).*
 
 ## Environment
 Package | Version
@@ -6,7 +6,7 @@ Package | Version
 Platform | Linux-5.4.0-1036-azure-x86_64-with-debian-buster-sid
 Python | 3.6.12 (default, Nov 24 2020, 19:17:35)  [GCC 7.5.0]
 onnx | 1.7.0
-onnx-tf | 1.7.0 ([7e1a2a4](https://github.com/onnx/onnx-tensorflow/commit/7e1a2a4b65ba10ed1ad8a133264f34961bfd5e56))
+onnx-tf | 1.7.0 ([c087a45](https://github.com/onnx/onnx-tensorflow/commit/c087a452bb944e2dea0a87f78476664f473f0bac))
 tensorflow | 2.3.1
 
 ## Summary
@@ -26,7 +26,7 @@ text/machine_comprehension/bert-squad
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:x: | 1. bertsquad-10 | 416M | 5 | 10 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 256 / 256 (100%)', 'Max absolute difference: 8.283661', 'Max relative difference: 15.0131445']
+:x: | 1. bertsquad-10 | 416M | 5 | 10 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 256 / 256 (100%)', 'Max absolute difference: 8.283662', 'Max relative difference: 15.013146']
 :x: | 2. bertsquad-8 | 416M | 5 | 8 | :ok: | :ok: | ValueError: Tried to convert 'input' to a tensor and failed. Error: None values not supported.
 
 ### 2. bidirectional_attention_flow
