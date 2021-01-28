@@ -1,4 +1,4 @@
-*Report generated at 2021-01-14T19:01:19Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([484247031](https://github.com/onnx/onnx-tensorflow/actions/runs/484247031)).*
+*Report generated at 2021-01-28T01:10:20Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([516580181](https://github.com/onnx/onnx-tensorflow/actions/runs/516580181)).*
 
 ## Environment
 Package | Version
@@ -6,7 +6,7 @@ Package | Version
 Platform | Linux-5.4.0-1036-azure-x86_64-with-debian-buster-sid
 Python | 3.6.12 (default, Nov 24 2020, 19:17:35)  [GCC 7.5.0]
 onnx | 1.7.0
-onnx-tf | 1.7.0 ([1a433b9](https://github.com/onnx/onnx-tensorflow/commit/1a433b9140cc4824ec50f13e3295a5cfcf046c27))
+onnx-tf | 1.7.0 ([b8a88de](https://github.com/onnx/onnx-tensorflow/commit/b8a88ded3dc16f438b9d6360a482d25ba8d620f7))
 tensorflow | 2.3.1
 
 ## Summary
@@ -14,8 +14,8 @@ Value | Count
 ---- | -----
 Models | 38
 Total | 126
-:heavy_check_mark: Passed | 104
-:warning: Limitation | 15
+:heavy_check_mark: Passed | 105
+:warning: Limitation | 14
 :x: Failed | 7
 :heavy_minus_sign: Skipped | 0
 
@@ -26,7 +26,7 @@ text/machine_comprehension/bert-squad
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:x: | 1. bertsquad-10 | 416M | 5 | 10 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 256 / 256 (100%)', 'Max absolute difference: 8.283661', 'Max relative difference: 15.0131445']
+:x: | 1. bertsquad-10 | 416M | 5 | 10 | :ok: | :ok: | ['Items are not equal:', " ACTUAL: dtype('float32')", " DESIRED: dtype('int64')"]
 :x: | 2. bertsquad-8 | 416M | 5 | 8 | :ok: | :ok: | ValueError: Tried to convert 'input' to a tensor and failed. Error: None values not supported.
 
 ### 2. bidirectional_attention_flow
@@ -58,7 +58,7 @@ text/machine_comprehension/t5
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :warning: | 1. t5-decoder-with-lm-head-12 | 620M | 6 | 12 | :ok: | :ok: | No test data provided in model zoo
-:warning: | 2. t5-encoder-12 | 418M | 6 | 12 | :ok: | :ok: | No test data provided in model zoo
+:warning: | 2. t5-encoder-12 | 620M | 6 | 12 | :ok: | :ok: | No test data provided in model zoo
 
 ### 6. age_gender
 vision/body_analysis/age_gender
@@ -182,7 +182,7 @@ vision/classification/mobilenet
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:warning: | 1. mobilenetv2-7 | 13M | 6 | 10 | :ok: | :ok: | No test data provided in model zoo
+:heavy_check_mark: | 1. mobilenetv2-7 | 13M | 6 | 10 | :ok: | :ok: | :ok:
 
 ### 19. rcnn_ilsvrc13
 vision/classification/rcnn_ilsvrc13
