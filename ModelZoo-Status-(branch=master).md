@@ -1,4 +1,4 @@
-*Report generated at 2021-02-08T22:53:59Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([549389450](https://github.com/onnx/onnx-tensorflow/actions/runs/549389450)).*
+*Report generated at 2021-02-09T02:27:59Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([549836218](https://github.com/onnx/onnx-tensorflow/actions/runs/549836218)).*
 
 ## Environment
 Package | Version
@@ -6,7 +6,7 @@ Package | Version
 Platform | Linux-5.4.0-1039-azure-x86_64-with-debian-buster-sid
 Python | 3.6.12 (default, Nov 24 2020, 19:17:35)  [GCC 7.5.0]
 onnx | 1.7.0
-onnx-tf | 1.7.0 ([ff01707](https://github.com/onnx/onnx-tensorflow/commit/ff01707f08b91d4f2923bf5e3ade6a9934ae5f52))
+onnx-tf | 1.7.0 ([dd41c02](https://github.com/onnx/onnx-tensorflow/commit/dd41c02db38d37d6e2a8f10a56e1b1bf9b87099e))
 tensorflow | 2.3.1
 
 ## Summary
