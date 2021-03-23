@@ -1,12 +1,12 @@
-*Report generated at 2021-03-17T01:25:24Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([659366637](https://github.com/onnx/onnx-tensorflow/actions/runs/659366637)).*
+*Report generated at 2021-03-23T21:15:11Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([680804402](https://github.com/onnx/onnx-tensorflow/actions/runs/680804402)).*
 
 ## Environment
 Package | Version
 ---- | -----
-Platform | Linux-5.4.0-1040-azure-x86_64-with-debian-bullseye-sid
+Platform | Linux-5.4.0-1041-azure-x86_64-with-debian-bullseye-sid
 Python | 3.6.13 (default, Feb 16 2021, 11:53:02)  [GCC 9.3.0]
 onnx | 1.7.0
-onnx-tf | 1.7.0 ([6685f45](https://github.com/onnx/onnx-tensorflow/commit/6685f45f3fed37a7d8868c4ecabe8390e489a67c))
+onnx-tf | 1.7.0 ([d1cafb8](https://github.com/onnx/onnx-tensorflow/commit/d1cafb84601afd97ae3baa142aff0c918859c803))
 tensorflow | 2.3.1
 
 ## Summary
@@ -58,7 +58,7 @@ text/machine_comprehension/t5
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :warning: | 1. t5-decoder-with-lm-head-12 | 620M | 6 | 12 | :ok: | :ok: | No test data provided in model zoo
-:warning: | 2. t5-encoder-12 | 418M | 6 | 12 | :ok: | :ok: | No test data provided in model zoo
+:warning: | 2. t5-encoder-12 | 620M | 6 | 12 | :ok: | :ok: | No test data provided in model zoo
 
 ### 6. age_gender
 vision/body_analysis/age_gender
