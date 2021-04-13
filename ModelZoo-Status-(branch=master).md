@@ -1,13 +1,13 @@
-*Report generated at 2021-04-13T16:55:45Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([745184842](https://github.com/onnx/onnx-tensorflow/actions/runs/745184842)).*
+*Report generated at 2021-03-30T01:49:25Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([699695996](https://github.com/onnx/onnx-tensorflow/actions/runs/699695996)).*
 
 ## Environment
 Package | Version
 ---- | -----
-Platform | Linux-5.4.0-1043-azure-x86_64-with-debian-bullseye-sid
+Platform | Linux-5.4.0-1041-azure-x86_64-with-debian-bullseye-sid
 Python | 3.6.13 (default, Feb 16 2021, 11:53:02)  [GCC 9.3.0]
-onnx | 1.8.0
-onnx-tf | 1.8.0 ([db9a0e8](https://github.com/onnx/onnx-tensorflow/commit/db9a0e8b604026eda3975375f2261c4d49009eea))
-tensorflow | 2.4.1
+onnx | 1.7.0
+onnx-tf | 1.7.0 ([af8b6a9](https://github.com/onnx/onnx-tensorflow/commit/af8b6a9825c288a80b8dd1b6edd1ea0cecd1556e))
+tensorflow | 2.3.1
 
 ## Summary
 Value | Count
@@ -58,7 +58,7 @@ text/machine_comprehension/t5
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :warning: | 1. t5-decoder-with-lm-head-12 | 620M | 6 | 12 | :ok: | :ok: | No test data provided in model zoo
-:warning: | 2. t5-encoder-12 | 418M | 6 | 12 | :ok: | :ok: | No test data provided in model zoo
+:warning: | 2. t5-encoder-12 | 620M | 6 | 12 | :ok: | :ok: | No test data provided in model zoo
 
 ### 6. age_gender
 vision/body_analysis/age_gender
@@ -271,7 +271,7 @@ vision/object_detection_segmentation/duc
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:x: | 1. ResNet101-DUC-7 | 249M | 3 | 7 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 526887 / 3040000 (17.3%)', 'Max absolute difference: 0.9994232', 'Max relative difference: 1.']
+:x: | 1. ResNet101-DUC-7 | 249M | 3 | 7 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 529761 / 3040000 (17.4%)', 'Max absolute difference: 0.9990995', 'Max relative difference: 1.']
 
 ### 26. faster-rcnn
 vision/object_detection_segmentation/faster-rcnn
