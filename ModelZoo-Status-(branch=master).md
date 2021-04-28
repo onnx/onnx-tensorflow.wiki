@@ -1,12 +1,12 @@
-*Report generated at 2021-04-20T19:52:11Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([768082359](https://github.com/onnx/onnx-tensorflow/actions/runs/768082359)).*
+*Report generated at 2021-04-28T18:56:29Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([793453475](https://github.com/onnx/onnx-tensorflow/actions/runs/793453475)).*
 
 ## Environment
 Package | Version
 ---- | -----
-Platform | Linux-5.4.0-1043-azure-x86_64-with-debian-bullseye-sid
+Platform | Linux-5.4.0-1046-azure-x86_64-with-debian-bullseye-sid
 Python | 3.6.13 (default, Feb 16 2021, 11:53:02)  [GCC 9.3.0]
 onnx | 1.8.0
-onnx-tf | 1.8.0 ([10b69db](https://github.com/onnx/onnx-tensorflow/commit/10b69dbf9c48e57174c58cb1df97e1c2c03b7cd0))
+onnx-tf | 1.8.0 ([74a617f](https://github.com/onnx/onnx-tensorflow/commit/74a617f68ecee0c06c914ba3db71be3ccc174ba6))
 tensorflow | 2.4.1
 
 ## Summary
@@ -111,8 +111,8 @@ vision/classification/caffenet
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:heavy_check_mark: | 1. caffenet-3 | 233M | 3 | 6 | :ok: | :ok: | :ok:
-:heavy_check_mark: | 2. caffenet-6 | 233M | 3 | 3 | :ok: | :ok: | :ok:
+:heavy_check_mark: | 1. caffenet-3 | 233M | 3 | 3 | :ok: | :ok: | :ok:
+:heavy_check_mark: | 2. caffenet-6 | 233M | 3 | 6 | :ok: | :ok: | :ok:
 :heavy_check_mark: | 3. caffenet-7 | 233M | 3 | 7 | :ok: | :ok: | :ok:
 :heavy_check_mark: | 4. caffenet-8 | 233M | 3 | 8 | :ok: | :ok: | :ok:
 :heavy_check_mark: | 5. caffenet-9 | 233M | 3 | 9 | :ok: | :ok: | :ok:
@@ -271,7 +271,7 @@ vision/object_detection_segmentation/duc
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:x: | 1. ResNet101-DUC-7 | 249M | 3 | 7 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 526887 / 3040000 (17.3%)', 'Max absolute difference: 0.9994232', 'Max relative difference: 1.']
+:x: | 1. ResNet101-DUC-7 | 249M | 3 | 7 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 529761 / 3040000 (17.4%)', 'Max absolute difference: 0.9990995', 'Max relative difference: 1.']
 
 ### 26. faster-rcnn
 vision/object_detection_segmentation/faster-rcnn
