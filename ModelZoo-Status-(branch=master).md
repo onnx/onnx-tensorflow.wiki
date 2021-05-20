@@ -1,12 +1,12 @@
-*Report generated at 2021-04-28T18:56:29Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([793453475](https://github.com/onnx/onnx-tensorflow/actions/runs/793453475)).*
+*Report generated at 2021-05-20T20:35:30Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([861452761](https://github.com/onnx/onnx-tensorflow/actions/runs/861452761)).*
 
 ## Environment
 Package | Version
 ---- | -----
-Platform | Linux-5.4.0-1046-azure-x86_64-with-debian-bullseye-sid
+Platform | Linux-5.4.0-1047-azure-x86_64-with-debian-bullseye-sid
 Python | 3.6.13 (default, Feb 16 2021, 11:53:02)  [GCC 9.3.0]
 onnx | 1.8.0
-onnx-tf | 1.8.0 ([74a617f](https://github.com/onnx/onnx-tensorflow/commit/74a617f68ecee0c06c914ba3db71be3ccc174ba6))
+onnx-tf | 1.8.0 ([86f1ecc](https://github.com/onnx/onnx-tensorflow/commit/86f1ecce678c846699dd41f5928a7deec0d93de6))
 tensorflow | 2.4.1
 
 ## Summary
@@ -271,7 +271,7 @@ vision/object_detection_segmentation/duc
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:x: | 1. ResNet101-DUC-7 | 249M | 3 | 7 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 529761 / 3040000 (17.4%)', 'Max absolute difference: 0.9990995', 'Max relative difference: 1.']
+:x: | 1. ResNet101-DUC-7 | 249M | 3 | 7 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 529669 / 3040000 (17.4%)', 'Max absolute difference: 0.99922323', 'Max relative difference: 1.']
 
 ### 26. faster-rcnn
 vision/object_detection_segmentation/faster-rcnn
@@ -314,7 +314,7 @@ vision/object_detection_segmentation/ssd-mobilenetv1
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:x: | 1. ssd_mobilenet_v1_10 | 28M | 5 | 10 | :ok: | :ok: | ['Items are not equal:', ' ACTUAL: 4', ' DESIRED: 1']
+:x: | 1. ssd_mobilenet_v1_10 | 28M | 5 | 10 | :ok: | :ok: | FileNotFoundError: [Errno 2] No such file or directory: 'wiki/test_model_and_data/ssd_mobilenet_v1/test_data_set_1/input_0.pb'
 
 ### 32. tiny-yolov2
 vision/object_detection_segmentation/tiny-yolov2
