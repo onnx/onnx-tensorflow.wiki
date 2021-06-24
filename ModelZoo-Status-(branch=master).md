@@ -1,4 +1,4 @@
-*Report generated at 2021-06-21T16:50:54Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([957539140](https://github.com/onnx/onnx-tensorflow/actions/runs/957539140)).*
+*Report generated at 2021-06-24T02:44:04Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([966326530](https://github.com/onnx/onnx-tensorflow/actions/runs/966326530)).*
 
 ## Environment
 Package | Version
@@ -6,7 +6,7 @@ Package | Version
 Platform | Linux-5.8.0-1033-azure-x86_64-with-debian-bullseye-sid
 Python | 3.6.13 (default, Feb 16 2021, 11:53:02)  [GCC 9.3.0]
 onnx | 1.8.0
-onnx-tf | 1.8.0 ([37e4cc6](https://github.com/onnx/onnx-tensorflow/commit/37e4cc64b58fce635450aa9d3c88632a52dd0c3a))
+onnx-tf | 1.8.0 ([be40574](https://github.com/onnx/onnx-tensorflow/commit/be40574e0fe12053a0e24b468215ff95afb6b487))
 tensorflow | 2.4.1
 
 ## Summary
@@ -58,7 +58,7 @@ text/machine_comprehension/t5
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :warning: | 1. t5-decoder-with-lm-head-12 | 620M | 6 | 12 | :ok: | :ok: | No test data provided in model zoo
-:warning: | 2. t5-encoder-12 | 418M | 6 | 12 | :ok: | :ok: | No test data provided in model zoo
+:warning: | 2. t5-encoder-12 | 620M | 6 | 12 | :ok: | :ok: | No test data provided in model zoo
 
 ### 6. age_gender
 vision/body_analysis/age_gender
@@ -271,7 +271,7 @@ vision/object_detection_segmentation/duc
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:x: | 1. ResNet101-DUC-7 | 249M | 3 | 7 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 529669 / 3040000 (17.4%)', 'Max absolute difference: 0.99922323', 'Max relative difference: 1.']
+:x: | 1. ResNet101-DUC-7 | 249M | 3 | 7 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 526887 / 3040000 (17.3%)', 'Max absolute difference: 0.9994232', 'Max relative difference: 1.']
 
 ### 26. faster-rcnn
 vision/object_detection_segmentation/faster-rcnn
