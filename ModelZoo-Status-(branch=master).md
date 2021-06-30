@@ -1,12 +1,12 @@
-*Report generated at 2021-06-25T02:23:02Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([969833665](https://github.com/onnx/onnx-tensorflow/actions/runs/969833665)).*
+*Report generated at 2021-06-30T18:45:13Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([987100785](https://github.com/onnx/onnx-tensorflow/actions/runs/987100785)).*
 
 ## Environment
 Package | Version
 ---- | -----
-Platform | Linux-5.8.0-1033-azure-x86_64-with-debian-bullseye-sid
+Platform | Linux-5.8.0-1036-azure-x86_64-with-debian-bullseye-sid
 Python | 3.6.13 (default, Feb 16 2021, 11:53:02)  [GCC 9.3.0]
 onnx | 1.8.0
-onnx-tf | 1.8.0 ([6de6f13](https://github.com/onnx/onnx-tensorflow/commit/6de6f1342f48f329b28c8707d34ae361b1678a0f))
+onnx-tf | 1.8.0 ([b240268](https://github.com/onnx/onnx-tensorflow/commit/b2402684e638bdf896fe35772426f1d2acf8e217))
 tensorflow | 2.4.1
 
 ## Summary
@@ -58,7 +58,7 @@ text/machine_comprehension/t5
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :warning: | 1. t5-decoder-with-lm-head-12 | 620M | 6 | 12 | :ok: | :ok: | No test data provided in model zoo
-:warning: | 2. t5-encoder-12 | 620M | 6 | 12 | :ok: | :ok: | No test data provided in model zoo
+:warning: | 2. t5-encoder-12 | 418M | 6 | 12 | :ok: | :ok: | No test data provided in model zoo
 
 ### 6. age_gender
 vision/body_analysis/age_gender
@@ -314,7 +314,7 @@ vision/object_detection_segmentation/ssd-mobilenetv1
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:x: | 1. ssd_mobilenet_v1_10 | 28M | 5 | 10 | :ok: | :ok: | FileNotFoundError: [Errno 2] No such file or directory: 'wiki/test_model_and_data/ssd_mobilenet_v1/test_data_set_1/input_0.pb'
+:x: | 1. ssd_mobilenet_v1_10 | 28M | 5 | 10 | :ok: | :ok: | ['Items are not equal:', ' ACTUAL: 4', ' DESIRED: 1']
 
 ### 32. tiny-yolov2
 vision/object_detection_segmentation/tiny-yolov2
