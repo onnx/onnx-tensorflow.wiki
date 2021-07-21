@@ -1,4 +1,4 @@
-*Report generated at 2021-07-17T16:05:56Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([1040437473](https://github.com/onnx/onnx-tensorflow/actions/runs/1040437473)).*
+*Report generated at 2021-07-21T01:25:47Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([1050642452](https://github.com/onnx/onnx-tensorflow/actions/runs/1050642452)).*
 
 ## Environment
 Package | Version
@@ -6,17 +6,17 @@ Package | Version
 Platform | Linux-5.8.0-1036-azure-x86_64-with-debian-bullseye-sid
 Python | 3.6.14 (default, Jul  5 2021, 20:52:02)  [GCC 9.3.0]
 onnx | 1.8.0
-onnx-tf | 1.8.0 ([e6be9b7](https://github.com/onnx/onnx-tensorflow/commit/e6be9b7300f566a9b1785fd29de2b14e5a9a8407))
+onnx-tf | 1.8.0 ([6a2822f](https://github.com/onnx/onnx-tensorflow/commit/6a2822f446c42c70f97f42a246efd30807d1fdda))
 tensorflow | 2.4.1
 
 ## Summary
 Value | Count
 ---- | -----
-Models | 38
-Total | 126
-:heavy_check_mark: Passed | 105
+Models | 39
+Total | 128
+:heavy_check_mark: Passed | 106
 :warning: Limitation | 14
-:x: Failed | 7
+:x: Failed | 8
 :heavy_minus_sign: Skipped | 0
 
 ## Details
@@ -216,7 +216,15 @@ Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF 
 :heavy_check_mark: | 14. resnet50-v1-7 | 98M | 3 | 8 | :ok: | :ok: | :ok:
 :heavy_check_mark: | 15. resnet50-v2-7 | 98M | 3 | 7 | :ok: | :ok: | :ok:
 
-### 21. shufflenet
+### 21. model_quantized
+vision/classification/resnet/model_quantized
+
+Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
+------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
+:x: | 1. resnet50-v1-12-int8 | 21M | 4 | 12 | :ok: | ValueError: slice index 3 of dimension 0 out of bounds. for '{{node strided_slice_13}} = StridedSlice[Index=DT_INT32, T=DT_INT8, begin_mask=0, ellipsis_mask=0, end_mask=0, new_axis_mask=0, shrink_axis_mask=1](strided_slice_12, strided_slice_13/stack, strided_slice_13/stack_1, strided_slice_13/stack_2)' with input shapes: [3,7,7], [1], [1], [1] and with computed input tensors: input[1] = <3>, input[2] = <4>, input[3] = <1>. | :heavy_minus_sign:
+:heavy_check_mark: | 2. resnet50-v1-12 | 92M | 4 | 12 | :ok: | :ok: | :ok:
+
+### 22. shufflenet
 vision/classification/shufflenet
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
@@ -228,7 +236,7 @@ Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF 
 :heavy_check_mark: | 5. shufflenet-9 | 5M | 3 | 9 | :ok: | :ok: | :ok:
 :heavy_check_mark: | 6. shufflenet-v2-10 | 9M | 6 | 10 | :ok: | :ok: | :ok:
 
-### 22. squeezenet
+### 23. squeezenet
 vision/classification/squeezenet
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
@@ -240,7 +248,7 @@ Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF 
 :heavy_check_mark: | 5. squeezenet1 | 5M | 3 | 9 | :ok: | :ok: | :ok:
 :heavy_check_mark: | 6. squeezenet1 | 5M | 3 | 7 | :ok: | :ok: | :ok:
 
-### 23. vgg
+### 24. vgg
 vision/classification/vgg
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
@@ -255,7 +263,7 @@ Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF 
 :heavy_check_mark: | 8. vgg19-caffe2-8 | 548M | 3 | 8 | :ok: | :ok: | :ok:
 :heavy_check_mark: | 9. vgg19-caffe2-9 | 548M | 3 | 9 | :ok: | :ok: | :ok:
 
-### 24. zfnet-512
+### 25. zfnet-512
 vision/classification/zfnet-512
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
@@ -266,21 +274,21 @@ Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF 
 :heavy_check_mark: | 4. zfnet512-8 | 333M | 3 | 8 | :ok: | :ok: | :ok:
 :heavy_check_mark: | 5. zfnet512-9 | 333M | 3 | 9 | :ok: | :ok: | :ok:
 
-### 25. duc
+### 26. duc
 vision/object_detection_segmentation/duc
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :x: | 1. ResNet101-DUC-7 | 249M | 3 | 7 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 526887 / 3040000 (17.3%)', 'Max absolute difference: 0.9994232', 'Max relative difference: 1.']
 
-### 26. faster-rcnn
+### 27. faster-rcnn
 vision/object_detection_segmentation/faster-rcnn
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :x: | 1. FasterRCNN-10 | 160M | 4 | 10 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', '(shapes (80, 4), (77, 4) mismatch)', ' x: array([[ 588.1974 ,  206.06781,  743.93445,  259.08737],', '       [ 273.3301 ,  432.5252 ,  327.75058,  490.80524],']
 
-### 27. fcn
+### 28. fcn
 vision/object_detection_segmentation/fcn
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
@@ -288,35 +296,35 @@ Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF 
 :warning: | 1. fcn-resnet101-11 | 207M | 6 | 11 | :ok: | OpUnsupportedException: Resize coordinate_transformation_mode=pytorch_half_pixel is not supported in Tensorflow. | :heavy_minus_sign:
 :warning: | 2. fcn-resnet50-11 | 135M | 6 | 11 | :ok: | OpUnsupportedException: Resize coordinate_transformation_mode=pytorch_half_pixel is not supported in Tensorflow. | :heavy_minus_sign:
 
-### 28. mask-rcnn
+### 29. mask-rcnn
 vision/object_detection_segmentation/mask-rcnn
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :x: | 1. MaskRCNN-10 | 170M | 4 | 10 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', '(shapes (63, 4), (62, 4) mismatch)', ' x: array([[ 475.39844 ,  286.16537 ,  803.5265  ,  553.59546 ],', '       [ 873.8628  ,  402.8742  ,  909.85596 ,  428.6966  ],']
 
-### 29. retinanet
+### 30. retinanet
 vision/object_detection_segmentation/retinanet
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :heavy_check_mark: | 1. retinanet-9 | 218M | 6 | 9 | :ok: | :ok: | :ok:
 
-### 30. ssd
+### 31. ssd
 vision/object_detection_segmentation/ssd
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :heavy_check_mark: | 1. ssd-10 | 77M | 4 | 10 | :ok: | :ok: | :ok:
 
-### 31. ssd-mobilenetv1
+### 32. ssd-mobilenetv1
 vision/object_detection_segmentation/ssd-mobilenetv1
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :x: | 1. ssd_mobilenet_v1_10 | 28M | 5 | 10 | :ok: | :ok: | ['Items are not equal:', ' ACTUAL: 4', ' DESIRED: 1']
 
-### 32. tiny-yolov2
+### 33. tiny-yolov2
 vision/object_detection_segmentation/tiny-yolov2
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
@@ -324,35 +332,35 @@ Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF 
 :heavy_check_mark: | 1. tinyyolov2-7 | 61M | 5 | 7 | :ok: | :ok: | :ok:
 :heavy_check_mark: | 2. tinyyolov2-8 | 61M | 5 | 8 | :ok: | :ok: | :ok:
 
-### 33. tiny-yolov3
+### 34. tiny-yolov3
 vision/object_detection_segmentation/tiny-yolov3
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :heavy_check_mark: | 1. tiny-yolov3-11 | 34M | 6 | 11 | :ok: | :ok: | :ok:
 
-### 34. yolov2-coco
+### 35. yolov2-coco
 vision/object_detection_segmentation/yolov2-coco
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :warning: | 1. yolov2-coco-9 | 195M | 4 | 9 | :ok: | :ok: | No test data provided in model zoo
 
-### 35. yolov3
+### 36. yolov3
 vision/object_detection_segmentation/yolov3
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :heavy_check_mark: | 1. yolov3-10 | 236M | 5 | 10 | :ok: | :ok: | :ok:
 
-### 36. yolov4
+### 37. yolov4
 vision/object_detection_segmentation/yolov4
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :warning: | 1. yolov4 | 246M | 6 | 11 | :ok: | OpUnsupportedException: Resize coordinate_transformation_mode=half_pixel and  mode=nearest is not supported in Tensorflow. | :heavy_minus_sign:
 
-### 37. fast_neural_style
+### 38. fast_neural_style
 vision/style_transfer/fast_neural_style
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
@@ -368,7 +376,7 @@ Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF 
 :heavy_check_mark: | 9. udnie-8 | 6M | 4 | 8 | :ok: | :ok: | :ok:
 :heavy_check_mark: | 10. udnie-9 | 6M | 4 | 9 | :ok: | :ok: | :ok:
 
-### 38. sub_pixel_cnn_2016
+### 39. sub_pixel_cnn_2016
 vision/super_resolution/sub_pixel_cnn_2016
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
