@@ -1,22 +1,22 @@
-*Report generated at 2021-08-19T02:45:15Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([1145209252](https://github.com/onnx/onnx-tensorflow/actions/runs/1145209252)).*
+*Report generated at 2021-09-02T21:04:39Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([1195368340](https://github.com/onnx/onnx-tensorflow/actions/runs/1195368340)).*
 
 ## Environment
 Package | Version
 ---- | -----
-Platform | Linux-5.8.0-1039-azure-x86_64-with-debian-bullseye-sid
-Python | 3.6.14 (default, Jul  5 2021, 20:52:02)  [GCC 9.3.0]
-onnx | 1.8.0
-onnx-tf | 1.8.0 ([bba676f](https://github.com/onnx/onnx-tensorflow/commit/bba676f8b21472609e71e93c0a51dce65509e74a))
-tensorflow | 2.4.1
+Platform | Linux-5.8.0-1040-azure-x86_64-with-glibc2.2.5
+Python | 3.8.11 (default, Jul  5 2021, 19:22:52)  [GCC 9.3.0]
+onnx | 1.9.0
+onnx-tf | 1.9.0 ([d254920](https://github.com/onnx/onnx-tensorflow/commit/d2549204e22728744484a0b607e0993009bdfbb4))
+tensorflow | 2.6.0
 
 ## Summary
 Value | Count
 ---- | -----
 Models | 38
-Total | 126
-:heavy_check_mark: Passed | 105
+Total | 128
+:heavy_check_mark: Passed | 106
 :warning: Limitation | 14
-:x: Failed | 7
+:x: Failed | 8
 :heavy_minus_sign: Skipped | 0
 
 ## Details
@@ -213,8 +213,10 @@ Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF 
 :heavy_check_mark: | 11. resnet50-caffe2-v1-7 | 98M | 3 | 7 | :ok: | :ok: | :ok:
 :heavy_check_mark: | 12. resnet50-caffe2-v1-8 | 98M | 3 | 8 | :ok: | :ok: | :ok:
 :heavy_check_mark: | 13. resnet50-caffe2-v1-9 | 98M | 3 | 9 | :ok: | :ok: | :ok:
-:heavy_check_mark: | 14. resnet50-v1-7 | 98M | 3 | 8 | :ok: | :ok: | :ok:
-:heavy_check_mark: | 15. resnet50-v2-7 | 98M | 3 | 7 | :ok: | :ok: | :ok:
+:x: | 14. resnet50-v1-12-int8 | 21M | 4 | 12 | :ok: | ValueError: slice index 3 of dimension 0 out of bounds. for '{{node strided_slice_13}} = StridedSlice[Index=DT_INT32, T=DT_INT8, begin_mask=0, ellipsis_mask=0, end_mask=0, new_axis_mask=0, shrink_axis_mask=1](strided_slice_12, strided_slice_13/stack, strided_slice_13/stack_1, strided_slice_13/stack_2)' with input shapes: [3,7,7], [1], [1], [1] and with computed input tensors: input[1] = <3>, input[2] = <4>, input[3] = <1>. | :heavy_minus_sign:
+:heavy_check_mark: | 15. resnet50-v1-12 | 92M | 4 | 12 | :ok: | :ok: | :ok:
+:heavy_check_mark: | 16. resnet50-v1-7 | 98M | 3 | 8 | :ok: | :ok: | :ok:
+:heavy_check_mark: | 17. resnet50-v2-7 | 98M | 3 | 7 | :ok: | :ok: | :ok:
 
 ### 21. shufflenet
 vision/classification/shufflenet
@@ -271,7 +273,7 @@ vision/object_detection_segmentation/duc
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:x: | 1. ResNet101-DUC-7 | 249M | 3 | 7 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 529669 / 3040000 (17.4%)', 'Max absolute difference: 0.99922323', 'Max relative difference: 1.']
+:x: | 1. ResNet101-DUC-7 | 249M | 3 | 7 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 529761 / 3040000 (17.4%)', 'Max absolute difference: 0.9990995', 'Max relative difference: 1.']
 
 ### 26. faster-rcnn
 vision/object_detection_segmentation/faster-rcnn
@@ -314,7 +316,7 @@ vision/object_detection_segmentation/ssd-mobilenetv1
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:x: | 1. ssd_mobilenet_v1_10 | 28M | 5 | 10 | :ok: | :ok: | FileNotFoundError: [Errno 2] No such file or directory: 'wiki/test_model_and_data/ssd_mobilenet_v1/test_data_set_1/input_0.pb'
+:x: | 1. ssd_mobilenet_v1_10 | 28M | 5 | 10 | :ok: | :ok: | ['Items are not equal:', ' ACTUAL: 4', ' DESIRED: 1']
 
 ### 32. tiny-yolov2
 vision/object_detection_segmentation/tiny-yolov2
