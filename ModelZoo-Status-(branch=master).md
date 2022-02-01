@@ -1,22 +1,22 @@
-*Report generated at 2022-01-07T02:38:15Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([1665429086](https://github.com/onnx/onnx-tensorflow/actions/runs/1665429086)).*
+*Report generated at 2022-02-01T20:31:48Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([1779758476](https://github.com/onnx/onnx-tensorflow/actions/runs/1779758476)).*
 
 ## Environment
 Package | Version
 ---- | -----
-Platform | Linux-5.11.0-1022-azure-x86_64-with-glibc2.2.5
+Platform | Linux-5.11.0-1027-azure-x86_64-with-glibc2.2.5
 Python | 3.8.12 (default, Oct 18 2021, 14:07:50)  [GCC 9.3.0]
 onnx | 1.9.0
-onnx-tf | 1.9.0 ([6194294](https://github.com/onnx/onnx-tensorflow/commit/6194294c9f2f1c9270a614f6ae5078f2095587b7))
+onnx-tf | 1.9.0 ([3f87e62](https://github.com/onnx/onnx-tensorflow/commit/3f87e6235c96f2f66e523d95dc35ff4802862231))
 tensorflow | 2.6.2
 
 ## Summary
 Value | Count
 ---- | -----
 Models | 39
-Total | 145
-:heavy_check_mark: Passed | 114
-:warning: Limitation | 14
-:x: Failed | 17
+Total | 154
+:heavy_check_mark: Passed | 117
+:warning: Limitation | 15
+:x: Failed | 22
 :heavy_minus_sign: Skipped | 0
 
 ## Details
@@ -146,7 +146,8 @@ vision/classification/efficientnet-lite4
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:heavy_check_mark: | 1. efficientnet-lite4-11 | 50M | 6 | 11 | :ok: | :ok: | :ok:
+:x: | 1. efficientnet-lite4-11-int8 | 13M | 6 | 11 | :ok: | ValueError: slice index 3 of dimension 0 out of bounds. for '{{node strided_slice_13}} = StridedSlice[Index=DT_INT32, T=DT_INT8, begin_mask=0, ellipsis_mask=0, end_mask=0, new_axis_mask=0, shrink_axis_mask=1](strided_slice_12, strided_slice_13/stack, strided_slice_13/stack_1, strided_slice_13/stack_2)' with input shapes: [3,3,3], [1], [1], [1] and with computed input tensors: input[1] = <3>, input[2] = <4>, input[3] = <1>. | :heavy_minus_sign:
+:heavy_check_mark: | 2. efficientnet-lite4-11 | 50M | 6 | 11 | :ok: | :ok: | :ok:
 
 ### 15. googlenet
 vision/classification/inception_and_googlenet/googlenet
@@ -166,11 +167,13 @@ vision/classification/inception_and_googlenet/inception_v1
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:heavy_check_mark: | 1. inception-v1-3 | 27M | 3 | 3 | :ok: | :ok: | :ok:
-:heavy_check_mark: | 2. inception-v1-6 | 27M | 3 | 6 | :ok: | :ok: | :ok:
-:heavy_check_mark: | 3. inception-v1-7 | 27M | 3 | 7 | :ok: | :ok: | :ok:
-:heavy_check_mark: | 4. inception-v1-8 | 27M | 3 | 8 | :ok: | :ok: | :ok:
-:heavy_check_mark: | 5. inception-v1-9 | 27M | 3 | 9 | :ok: | :ok: | :ok:
+:x: | 1. inception-v1-12-int8 | 10M | 7 | 12 | :ok: | ValueError: slice index 3 of dimension 0 out of bounds. for '{{node strided_slice_13}} = StridedSlice[Index=DT_INT32, T=DT_INT8, begin_mask=0, ellipsis_mask=0, end_mask=0, new_axis_mask=0, shrink_axis_mask=1](strided_slice_12, strided_slice_13/stack, strided_slice_13/stack_1, strided_slice_13/stack_2)' with input shapes: [3,7,7], [1], [1], [1] and with computed input tensors: input[1] = <3>, input[2] = <4>, input[3] = <1>. | :heavy_minus_sign:
+:heavy_check_mark: | 2. inception-v1-12 | 27M | 7 | 12 | :ok: | :ok: | :ok:
+:heavy_check_mark: | 3. inception-v1-3 | 27M | 3 | 3 | :ok: | :ok: | :ok:
+:heavy_check_mark: | 4. inception-v1-6 | 27M | 3 | 6 | :ok: | :ok: | :ok:
+:heavy_check_mark: | 5. inception-v1-7 | 27M | 3 | 7 | :ok: | :ok: | :ok:
+:heavy_check_mark: | 6. inception-v1-8 | 27M | 3 | 8 | :ok: | :ok: | :ok:
+:heavy_check_mark: | 7. inception-v1-9 | 27M | 3 | 9 | :ok: | :ok: | :ok:
 
 ### 17. inception_v2
 vision/classification/inception_and_googlenet/inception_v2
@@ -312,6 +315,8 @@ Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF 
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :warning: | 1. fcn-resnet101-11 | 207M | 6 | 11 | :ok: | OpUnsupportedException: Resize coordinate_transformation_mode=pytorch_half_pixel is not supported in Tensorflow. | :heavy_minus_sign:
 :warning: | 2. fcn-resnet50-11 | 135M | 6 | 11 | :ok: | OpUnsupportedException: Resize coordinate_transformation_mode=pytorch_half_pixel is not supported in Tensorflow. | :heavy_minus_sign:
+:x: | 3. fcn-resnet50-12-int8 | 34M | 7 | 12 | :ok: | ValueError: slice index 3 of dimension 0 out of bounds. for '{{node strided_slice_13}} = StridedSlice[Index=DT_INT32, T=DT_INT8, begin_mask=0, ellipsis_mask=0, end_mask=0, new_axis_mask=0, shrink_axis_mask=1](strided_slice_12, strided_slice_13/stack, strided_slice_13/stack_1, strided_slice_13/stack_2)' with input shapes: [3,7,7], [1], [1], [1] and with computed input tensors: input[1] = <3>, input[2] = <4>, input[3] = <1>. | :heavy_minus_sign:
+:warning: | 4. fcn-resnet50-12 | 135M | 7 | 12 | :ok: | OpUnsupportedException: Resize coordinate_transformation_mode=pytorch_half_pixel is not supported in Tensorflow. | :heavy_minus_sign:
 
 ### 29. mask-rcnn
 vision/object_detection_segmentation/mask-rcnn
@@ -333,6 +338,8 @@ vision/object_detection_segmentation/ssd
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :heavy_check_mark: | 1. ssd-10 | 77M | 4 | 10 | :ok: | :ok: | :ok:
+:x: | 2. ssd-12-int8 | 20M | 7 | 12 | :ok: | ValueError: slice index 3 of dimension 0 out of bounds. for '{{node strided_slice_13}} = StridedSlice[Index=DT_INT32, T=DT_INT8, begin_mask=0, ellipsis_mask=0, end_mask=0, new_axis_mask=0, shrink_axis_mask=1](strided_slice_12, strided_slice_13/stack, strided_slice_13/stack_1, strided_slice_13/stack_2)' with input shapes: [3,7,7], [1], [1], [1] and with computed input tensors: input[1] = <3>, input[2] = <4>, input[3] = <1>. | :heavy_minus_sign:
+:heavy_check_mark: | 3. ssd-12 | 77M | 7 | 12 | :ok: | :ok: | :ok:
 
 ### 32. ssd-mobilenetv1
 vision/object_detection_segmentation/ssd-mobilenetv1
@@ -340,6 +347,8 @@ vision/object_detection_segmentation/ssd-mobilenetv1
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :x: | 1. ssd_mobilenet_v1_10 | 28M | 5 | 10 | :ok: | :ok: | FileNotFoundError: [Errno 2] No such file or directory: 'wiki/test_model_and_data/ssd_mobilenet_v1/test_data_set_1/input_0.pb'
+:x: | 2. ssd_mobilenet_v1_12-int8 | 9M | 7 | 12 | :ok: | ValueError: slice index 3 of dimension 0 out of bounds. for '{{node strided_slice_13}} = StridedSlice[Index=DT_INT32, T=DT_INT8, begin_mask=0, ellipsis_mask=0, end_mask=0, new_axis_mask=0, shrink_axis_mask=1](strided_slice_12, strided_slice_13/stack, strided_slice_13/stack_1, strided_slice_13/stack_2)' with input shapes: [3,3,3], [1], [1], [1] and with computed input tensors: input[1] = <3>, input[2] = <4>, input[3] = <1>. | :heavy_minus_sign:
+:heavy_check_mark: | 3. ssd_mobilenet_v1_12 | 28M | 7 | 12 | :ok: | :ok: | :ok:
 
 ### 33. tiny-yolov2
 vision/object_detection_segmentation/tiny-yolov2
