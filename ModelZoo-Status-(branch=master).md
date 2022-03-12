@@ -1,13 +1,13 @@
-*Report generated at 2022-02-01T20:31:48Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([1779758476](https://github.com/onnx/onnx-tensorflow/actions/runs/1779758476)).*
+*Report generated at 2022-03-12T14:02:41Z via [GitHub Actions](https://github.com/onnx/onnx-tensorflow/actions) ([1973066251](https://github.com/onnx/onnx-tensorflow/actions/runs/1973066251)).*
 
 ## Environment
 Package | Version
 ---- | -----
-Platform | Linux-5.11.0-1027-azure-x86_64-with-glibc2.2.5
+Platform | Linux-5.11.0-1028-azure-x86_64-with-glibc2.2.5
 Python | 3.8.12 (default, Oct 18 2021, 14:07:50)  [GCC 9.3.0]
-onnx | 1.9.0
-onnx-tf | 1.9.0 ([3f87e62](https://github.com/onnx/onnx-tensorflow/commit/3f87e6235c96f2f66e523d95dc35ff4802862231))
-tensorflow | 2.6.2
+onnx | 1.10.2
+onnx-tf | 1.9.0 ([bc75ab9](https://github.com/onnx/onnx-tensorflow/commit/bc75ab90549cba18aeaeeee7790f073170f0b8e7))
+tensorflow | 2.8.0
 
 ## Summary
 Value | Count
@@ -27,8 +27,8 @@ text/machine_comprehension/bert-squad
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :x: | 1. bertsquad-10 | 416M | 5 | 10 | :ok: | :ok: | ['Items are not equal:', " ACTUAL: dtype('float32')", " DESIRED: dtype('int64')"]
-:x: | 2. bertsquad-12-int8 | 119M | 7 | 12 | :ok: | ValueError: 'onnx_tf_prefix_bert/embeddings/MatMul:0_output_quantized_cast' is not a valid scope name | :heavy_minus_sign:
-:x: | 3. bertsquad-12 | 416M | 7 | 12 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 185 / 256 (72.3%)', 'Max absolute difference: 0.09927034', 'Max relative difference: 0.01622305']
+:x: | 2. bertsquad-12-int8 | 119M | 7 | 12 | :ok: | ValueError: 'onnx_tf_prefix_bert/embeddings/MatMul:0_output_quantized_cast' is not a valid root scope name. A root scope name has to match the following pattern: ^[A-Za-z0-9.][A-Za-z0-9_.\\/>-]*$ | :heavy_minus_sign:
+:x: | 3. bertsquad-12 | 416M | 7 | 12 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 185 / 256 (72.3%)', 'Max absolute difference: 0.09927511', 'Max relative difference: 0.01622382']
 :x: | 4. bertsquad-8 | 416M | 5 | 8 | :ok: | :ok: | ValueError: Tried to convert 'input' to a tensor and failed. Error: None values not supported.
 
 ### 2. bidirectional_attention_flow
@@ -51,7 +51,7 @@ text/machine_comprehension/gpt2-bs
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:x: | 1. gpt2-lm-head-bs-12 | 634M | 7 | 12 | :ok: | TypeError: Expected any non-tensor type, got a tensor instead. | :heavy_minus_sign:
+:x: | 1. gpt2-lm-head-bs-12 | 634M | 7 | 12 | :ok: | TypeError: Expected any non-tensor type, but got a tensor instead. | :heavy_minus_sign:
 
 ### 5. roberta
 text/machine_comprehension/roberta
@@ -299,7 +299,7 @@ vision/object_detection_segmentation/duc
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:x: | 1. ResNet101-DUC-7 | 249M | 3 | 7 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 526887 / 3040000 (17.3%)', 'Max absolute difference: 0.9994232', 'Max relative difference: 1.']
+:x: | 1. ResNet101-DUC-7 | 249M | 3 | 7 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 529669 / 3040000 (17.4%)', 'Max absolute difference: 0.99922323', 'Max relative difference: 1.']
 
 ### 27. faster-rcnn
 vision/object_detection_segmentation/faster-rcnn
